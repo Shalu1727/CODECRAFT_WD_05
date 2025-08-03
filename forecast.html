@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>5-Day Forecast</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="weather-app">
+        <h1>5-Day Weather Forecast</h1>
+        <button onclick="toggleTheme()" class="toggle-btn">Toggle Mode</button>
+        <div class="search-box">
+            <input type="text" id="forecastCity" placeholder="Enter city name" />
+            <button onclick="getForecast()">Get Forecast</button>
+        </div>
+        <div id="spinner" class="spinner hidden"></div>
+        <div id="forecastResult" class="result-box forecast-grid"></div>
+        <a href="index.html" class="link-btn">Back to Current Weather</a>
+    </div>
+    <script src="forecast.js"></script>
+</body>
+
+</html>
